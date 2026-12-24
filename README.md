@@ -1,5 +1,8 @@
 # Automation Workflow Preview
 
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=.net&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=.net&logoColor=white)
+
 Still under research and development
 
 ### Application Flow Preview
