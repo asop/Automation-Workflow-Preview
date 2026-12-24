@@ -8,7 +8,7 @@ Still under research and development
 </p>
 
 <p align="center">
-  <img src="Preview/Capture2.png" alt="Capture 2" width="500">
+  <img src="Preview/Capture2.PNG" alt="Capture 2" width="500">
 </p>
 
 ### 1. Clone this repo
